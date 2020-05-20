@@ -7,6 +7,6 @@ SOSS and AMI, that is
 
 # AMI
 
-## Contents
+#### Contents
 
 - [NRM Simulator from Anthony](https://github.com/njcuk9999/jwst-mtl/tree/master/AMI/NRM_simulator)
