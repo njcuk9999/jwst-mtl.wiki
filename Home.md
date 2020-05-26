@@ -6,6 +6,15 @@
 #### 1.2 Projects:
 - [SOSS-Simulation](https://github.com/njcuk9999/jwst-mtl/projects/2)
 
+#### 1.3 Other
+ - [Meetings](https://github.com/njcuk9999/jwst-mtl/tree/master/SOSS/meetings)
+ - [Roadmap](https://github.com/njcuk9999/jwst-mtl/tree/master/SOSS/roadmap.md)
+ - [Tasks, Deadlines and Priorities](https://github.com/njcuk9999/jwst-mtl/tree/master/SOSS/Tasks.md)
+    - [Literature Review of GTO Targets](https://www.overleaf.com/3776911865xbtcpnxbgkww)
+ - [Installation Guides](https://github.com/njcuk9999/jwst-mtl/blob/master/SOSS/awesimsoss/installation_guides.md)
+ - [AWESimSOSS](https://github.com/njcuk9999/jwst-mtl/tree/master/SOSS/awesimsoss)
+ - [JWST Pipeline information](https://github.com/njcuk9999/jwst-mtl/blob/master/SOSS/JWST_Pipeline.md)
+
 # 2. AMI Index:
 
 #### 2.1 Code readmes
