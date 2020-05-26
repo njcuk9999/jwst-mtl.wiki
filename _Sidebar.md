@@ -14,3 +14,4 @@
 #### 2.2 Projects:
 - [AMI-SIM](https://github.com/njcuk9999/jwst-mtl/projects/1)
 - [AMI COMM](https://github.com/njcuk9999/jwst-mtl/projects/3)
+    - [Simulations Required](https://github.com/njcuk9999/jwst-mtl/wiki/AMI-Simulations-Required)
