@@ -6,7 +6,7 @@ An ETC workbook already exists (22157). I’ve sent a request to Deepashri
 to share it with us.
 
 
-| Obs Number | Target | array | Filter | NG | NINT | PrimDither | SubPixDither | NINTtotal | Done? |
+| Obs Number | Target | array | Filter | NG | NINT | PrimDither | SubPix Dither | NINTtotal | Done? |
 |------------|--------|-------|--------|----|------|------------|--------------|-----------|-------|
 | Obs 1 |  ABDor |  TASUB64 |  F480M |  7 |  1 |  1 |  1 |  1 | No |
 | Obs 1 |  ABDor |  SUB80 |  F480M |  5 |  65 |  2 |  1 |  130 | No |
