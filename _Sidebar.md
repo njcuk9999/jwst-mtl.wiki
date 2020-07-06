@@ -1,9 +1,13 @@
+# 0. General
+
+- [JWST account on maestria](https://github.com/njcuk9999/jwst-mtl/wiki/JWST-account-on-maestria)
+
 # 1. SOSS Index:
 
 #### 1.1 Code readmes
 - [SOSS master readme](https://github.com/njcuk9999/jwst-mtl/blob/master/SOSS/README.md)
 
-#### 2.2 Projects:
+#### 1.2 Projects:
 - [SOSS-Simulation](https://github.com/njcuk9999/jwst-mtl/projects/2)
 
 # 2. AMI Index:
