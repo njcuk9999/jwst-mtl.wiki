@@ -1,3 +1,8 @@
+# 0. General
+
+- [JWST account on maestria]()
+
+
 # 1. SOSS Index:
 
 #### 1.1 Code readmes
