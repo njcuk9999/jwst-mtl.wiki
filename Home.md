@@ -1,7 +1,7 @@
 # 0. General
 
 - [JWST account on maestria](https://github.com/njcuk9999/jwst-mtl/wiki/JWST-account-on-maestria)
-
+- [Using github for Dummies by Neil Cook](https://docs.google.com/presentation/d/1S6oh-mDwJyZbHcZSSYj9OEmZlaOzuIbxJVhk0FT3ijQ/edit#slide=id.p)
 
 # 1. SOSS Index:
 
