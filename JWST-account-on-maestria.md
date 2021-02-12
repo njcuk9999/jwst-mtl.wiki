@@ -4,7 +4,7 @@
 
 - Username: `jwst`
 - password: `Go!2021$`
-- ssh: `ssh -XY -oport=5822 jwst@maestria.astro.umontreal.ca`
+- ssh: `ssh -XY -oport=5822 jwst@genesis.astro.umontreal.ca`
 
 ## 2 conda environments
 
