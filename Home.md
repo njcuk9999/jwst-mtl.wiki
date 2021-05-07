@@ -19,6 +19,7 @@
  - [Installation Guides](https://github.com/njcuk9999/jwst-mtl/blob/master/SOSS/awesimsoss/installation_guides.md)
  - [AWESimSOSS](https://github.com/njcuk9999/jwst-mtl/tree/master/SOSS/awesimsoss)
  - [JWST Pipeline information](https://github.com/njcuk9999/jwst-mtl/blob/master/SOSS/JWST_Pipeline.md)
+ - [JWST Pipeline Documentation PDF](https://jwst-pipeline.readthedocs.io/_/downloads/en/latest/pdf/)
 
 # 2. AMI Index:
 
